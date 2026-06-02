@@ -7,5 +7,5 @@ Just someone who likes to tinker.
 <div align="center">
 <img src="https://github.com/puwawa/puwawa/blob/73d18bc82c3e97b94957f38284db2a1eed000046/caramelribbobcursetard.gif" 
      width="100%" 
-     style="height: 1080px; border: 20px solid #000000; border-radius: 10px;" />
+     style="height: 720px; border: 20px solid #000000; border-radius: 10px;" />
 </div>
